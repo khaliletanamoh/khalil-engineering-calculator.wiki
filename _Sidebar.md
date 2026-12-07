@@ -1,14 +1,12 @@
-KHALIL ENGINEERING CALCULATOR
+## KHALIL ENGINEERING CALCULATOR
 
-Navigation
-
+### Main
 - [[Home]]
 - [[Getting Started]]
 - [[Features]]
 - [[User Guide]]
 
-Calculator Tools
-
+### Calculator Tools
 - [[Scientific Calculator]]
 - [[Matrix Operations]]
 - [[Complex Numbers]]
@@ -18,21 +16,13 @@ Calculator Tools
 - [[Regression]]
 - [[Unit Conversion]]
 
-Project
-
+### Documentation
 - [[About the Project]]
 - [[Changelog]]
 - [[Release Notes]]
 - [[Security Policy]]
 - [[Contributing]]
 
-External Links
-
-- "Official Website" (https://khaliletanamoh.github.io/khalil-engineering-calculator/)
-- "GitHub Repository" (https://github.com/khaliletanamoh/khalil-engineering-calculator)
-
----
-
-Developed by Khalil Etana
-
-Learn. Build. Innovate. Share.
+### External Links
+- [Official Website](https://khaliletanamoh.github.io/khalil-engineering-calculator/)
+- [GitHub Repository](https://github.com/khaliletanamoh/khalil-engineering-calculator)
